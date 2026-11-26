@@ -11,8 +11,7 @@
   "directory": "chars/char0",
   "image": "Covers/char0.png",
   "pmx": "Rossi Ver1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190266,
@@ -26,8 +25,7 @@
   "directory": "chars/char11",
   "image": "Covers/char11.png",
   "pmx": "流萤—Lolita.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190267,
@@ -41,8 +39,7 @@
   "directory": "chars/char2",
   "image": "Covers/char2.png",
   "pmx": "清宵 R18.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190268,
@@ -56,8 +53,7 @@
   "directory": "chars/char3",
   "image": "Covers/char3.png",
   "pmx": "Aqua_BaseBody_R15_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190269,
@@ -71,8 +67,7 @@
   "directory": "chars/char4",
   "image": "Covers/char4.png",
   "pmx": "vax.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190270,
@@ -86,8 +81,7 @@
   "directory": "chars/char5",
   "image": "Covers/char5.png",
   "pmx": "Noshiro_BaseBody_Hi_0.8.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190271,
@@ -101,8 +95,7 @@
   "directory": "chars/char6",
   "image": "Covers/char6.png",
   "pmx": "爱丽丝(Alice) Ver1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190272,
@@ -116,8 +109,7 @@
   "directory": "chars/char7",
   "image": "Covers/char7.png",
   "pmx": "爱丽丝泳装.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190273,
@@ -131,8 +123,7 @@
   "directory": "chars/char8",
   "image": "Covers/char8.png",
   "pmx": "武器.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190274,
@@ -146,8 +137,7 @@
   "directory": "chars/char9",
   "image": "Covers/char9.png",
   "pmx": "Elysia R18Ver1.1（女僕+泳裝）.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190275,
@@ -161,8 +151,7 @@
   "directory": "chars/char101",
   "image": "Covers/char101.png",
   "pmx": "suti.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190276,
@@ -176,8 +165,7 @@
   "directory": "chars/char111",
   "image": "Covers/char111.png",
   "pmx": "Wakamo_2BCos_1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190277,
@@ -191,8 +179,7 @@
   "directory": "chars/char121",
   "image": "Covers/char121.png",
   "pmx": "POWER式猫塚ヒビキ.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 190278,
@@ -206,7 +193,6 @@
   "directory": "chars/char13",
   "image": "Covers/char13.png",
   "pmx": "CheerHibiki_ByPOWER.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  }
 ]
