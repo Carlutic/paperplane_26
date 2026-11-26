@@ -11,8 +11,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "洛茜 R18.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191352,
@@ -26,8 +25,7 @@
   "directory": "chars/char5",
   "image": "Covers/char5.png",
   "pmx": "Noshiro_JK1_Hi_0.8.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191353,
@@ -41,8 +39,7 @@
   "directory": "chars/char8",
   "image": "Covers/char8.png",
   "pmx": "爱芮 R18.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191354,
@@ -56,8 +53,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "A爱莉希雅R18v1.1.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191355,
@@ -71,8 +67,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "B爱莉希雅R18v1.1.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191356,
@@ -86,8 +81,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "B爱莉希雅R18v1.1（IK）.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191357,
@@ -101,8 +95,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "B爱莉希雅R18v1.1（素体）.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191358,
@@ -116,8 +109,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "法杖.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191359,
@@ -131,8 +123,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "飞鱼.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191360,
@@ -146,8 +137,7 @@
   "directory": "chars/char101",
   "image": "Covers/char101.png",
   "pmx": "爱莉希雅素体.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191361,
@@ -161,8 +151,7 @@
   "directory": "chars/char101",
   "image": "Covers/char101.png",
   "pmx": "粉色妖精小姐头1.1.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191362,
@@ -176,8 +165,7 @@
   "directory": "chars/char101",
   "image": "Covers/char101.png",
   "pmx": "素体.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191363,
@@ -191,8 +179,7 @@
   "directory": "chars/char111",
   "image": "Covers/char111.png",
   "pmx": "Wakamo_BaseBody_1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191364,
@@ -206,8 +193,7 @@
   "directory": "chars/char111",
   "image": "Covers/char111.png",
   "pmx": "Wakamo_BunnyB_1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191365,
@@ -221,8 +207,7 @@
   "directory": "chars/char111",
   "image": "Covers/char111.png",
   "pmx": "Wakamo_BunnyW_1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191366,
@@ -236,8 +221,7 @@
   "directory": "chars/char111",
   "image": "Covers/char111.png",
   "pmx": "Wakamo_CowSwimsuit_1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191367,
@@ -251,8 +235,7 @@
   "directory": "chars/char111",
   "image": "Covers/char111.png",
   "pmx": "Wakamo_TifaCos_1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191368,
@@ -266,8 +249,7 @@
   "directory": "chars/char111",
   "image": "Covers/char111.png",
   "pmx": "Wakamo_Uniform_1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191369,
@@ -281,8 +263,7 @@
   "directory": "chars/char12",
   "image": "Covers/char12.png",
   "pmx": "Wakamo_Bikini2B_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191370,
@@ -296,8 +277,7 @@
   "directory": "chars/char12",
   "image": "Covers/char12.png",
   "pmx": "Wakamo_Bikini2W_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191371,
@@ -311,8 +291,7 @@
   "directory": "chars/char12",
   "image": "Covers/char12.png",
   "pmx": "Wakamo_Bikini_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  },
  {
   "id": 191372,
@@ -326,7 +305,6 @@
   "directory": "chars/char12",
   "image": "Covers/char12.png",
   "pmx": "Wakamo_Tracksuit_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_26/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_26/"
  }
 ]
